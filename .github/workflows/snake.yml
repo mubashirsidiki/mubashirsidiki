@@ -17,15 +17,15 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Generate GitHub Contributions Snake
         uses: Platane/snk@v3
         with:
           github_user_name: mubashirsidiki
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#7C3AED&color_dots=#ebedf0,#c4b5fd,#a78bfa,#8b5cf6,#6d28d9
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#BD93F9&color_dots=#232530,#383A4A,#6272A4,#8BE9FD,#50FA7B
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

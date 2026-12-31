@@ -33,9 +33,6 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests
 
-      - name: Run year progress update
-        run: python scripts/update_year_progress.py
-
       - name: Run stats update script
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}

@@ -266,9 +266,9 @@ def update_readme(stats):
 
     # Create the dynamic stats badges section (only Pull Requests & Merged)
     new_stats_section = f'''<!-- START_GITHUB_STATS -->
-<p align="center">
-  <img src="https://img.shields.io/badge/🔄_Pull_Requests-{stats['total_prs']:,}-238636?style=for-the-badge&labelColor=151515&color=151515" alt="PRs" width="240" />
-  <img src="https://img.shields.io/badge/✅_Merged-{stats['merged_prs']:,}_({stats['merge_rate']}%25)-238636?style=for-the-badge&labelColor=151515&color=151515" alt="Merged" width="240" />
+<p>
+  <img src="https://img.shields.io/badge/Pull_Requests-{stats['total_prs']:,}-1E2029?style=for-the-badge&logo=git&logoColor=BD93F9&labelColor=232530" alt="PRs" />&nbsp;
+  <img src="https://img.shields.io/badge/Merged-{stats['merged_prs']:,}_({stats['merge_rate']}%25)-1E2029?style=for-the-badge&logo=github&logoColor=50FA7B&labelColor=232530" alt="Merged" />
 </p>
 <!-- END_GITHUB_STATS -->'''
 
