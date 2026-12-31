@@ -69,8 +69,8 @@
 
 <!-- START_GITHUB_STATS -->
 <p>
-  <img src="https://img.shields.io/badge/Pull_Requests-199-1E2029?style=for-the-badge&logo=git&logoColor=BD93F9&labelColor=232530" alt="PRs" />&nbsp;
-  <img src="https://img.shields.io/badge/Merged-177_(88.9%25)-1E2029?style=for-the-badge&logo=github&logoColor=50FA7B&labelColor=232530" alt="Merged" />
+  <img src="https://img.shields.io/badge/Pull_Requests-29-1E2029?style=for-the-badge&logo=git&logoColor=BD93F9&labelColor=232530" alt="PRs" />&nbsp;
+  <img src="https://img.shields.io/badge/Merged-17_(58.6%25)-1E2029?style=for-the-badge&logo=github&logoColor=50FA7B&labelColor=232530" alt="Merged" />
 </p>
 <!-- END_GITHUB_STATS -->
 
