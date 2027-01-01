@@ -8,6 +8,7 @@ user = os.environ.get("GH_USER", "mubashirsidiki")
 token = os.environ["GH_TOKEN"]
 min_s = int(os.environ.get("MIN_STARS", "1"))
 exclude_owners = {"vikrambhat2"}
+exclude_repos = {"sudarshan-koirala/youtube-stuffs"}
 
 
 def gh(url):
@@ -51,6 +52,8 @@ for repo_url, pr_count in repo_map.items():
     except Exception:
         continue
     if rd.get("owner", {}).get("login", "").lower() in exclude_owners:
+        continue
+    if rd.get("full_name", "").lower() in exclude_repos:
         continue
     if rd.get("stargazers_count", 0) < min_s:
         continue
