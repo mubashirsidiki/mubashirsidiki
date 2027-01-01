@@ -23,7 +23,7 @@
 
 ### About Me
 
-- **AI Product Builder & Freelance AI Engineer** based in Berlin, shipping production systems across **Voice AI**, **Multi-Agent Workflows**, **Private RAG**, and **Computer Vision**.
+- **AI Product Builder & Freelance AI Engineer** based in Germany, shipping production systems across **Voice AI**, **Multi-Agent Workflows**, **Private RAG**, and **Computer Vision**.
 - Building AI products at **[WorkApply](https://www.workapply.ai/)** (custom self-hosted models, real-time voice receptionists, and broadcast tennis CV analytics) with **Opik**, **Promptfoo**, and per-call cost tracking.
 - **1st Place (Solo, 200+ teams)** at the **Traversaal x Optimized AI Global Hackathon 2025**, judged by engineers from Google & NVIDIA.
 - **Want to build an AI product, automate a workflow, or cut LLM API costs?** Reach out at **mubashirsidiki@gmail.com** or on **[LinkedIn](https://www.linkedin.com/in/mubashirsidiki/)**.
